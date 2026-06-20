@@ -1,0 +1,312 @@
+{
+  "schema_version": "kg_simulator_catalog_v1",
+  "generated_at": "2026-06-13T17:43:41.548563+00:00",
+  "origin": "controlled_simulation",
+  "reference_date": "2026-01-01",
+  "pilot": "anv",
+  "providers": [
+    {
+      "provider_id": "ANV_SIM_P01",
+      "pilot": "anv",
+      "archetype": "low_cost",
+      "capabilities": {
+        "production_modes": [
+          "off_site"
+        ],
+        "impact_resistance_support": false,
+        "max_dimensions": {
+          "length": 3.0,
+          "height": 3.0,
+          "width": 1.0,
+          "unit": "meter"
+        },
+        "material_families": [
+          "concrete",
+          "polymer"
+        ],
+        "material_types": {
+          "concrete": [
+            "reinforced_concrete",
+            "standard"
+          ],
+          "polymer": [
+            "standard"
+          ]
+        },
+        "location": "Warsaw",
+        "production_rate_m3_per_day": 0.5,
+        "cost_rate_eur_per_m3": 9000.0,
+        "green_score": 0.55
+      },
+      "current_state": {
+        "stability_score": 0.75,
+        "lead_time_days": 10,
+        "cost_surcharge_pct": 0.0
+      },
+      "provenance": {
+        "origin": "controlled_simulation",
+        "assumption_ids": [
+          "ASSUMPTION-ANV-01",
+          "ASSUMPTION-ANV-02",
+          "ASSUMPTION-ANV-03",
+          "ASSUMPTION-ANV-04",
+          "ASSUMPTION-ANV-05",
+          "ASSUMPTION-ANV-06"
+        ]
+      }
+    },
+    {
+      "provider_id": "ANV_SIM_P02",
+      "pilot": "anv",
+      "archetype": "fast",
+      "capabilities": {
+        "production_modes": [
+          "on_site",
+          "off_site",
+          "hybrid"
+        ],
+        "impact_resistance_support": true,
+        "max_dimensions": {
+          "length": 3.0,
+          "height": 3.0,
+          "width": 3.0,
+          "unit": "meter"
+        },
+        "material_families": [
+          "concrete",
+          "polymer",
+          "composite"
+        ],
+        "material_types": {
+          "concrete": [
+            "reinforced_concrete",
+            "standard",
+            "uhpc"
+          ],
+          "polymer": [
+            "standard"
+          ],
+          "composite": [
+            "standard"
+          ]
+        },
+        "location": "Brussels",
+        "production_rate_m3_per_day": 1.2,
+        "cost_rate_eur_per_m3": 14000.0,
+        "green_score": 0.6
+      },
+      "current_state": {
+        "stability_score": 0.82,
+        "lead_time_days": 3,
+        "cost_surcharge_pct": 8.0
+      },
+      "provenance": {
+        "origin": "controlled_simulation",
+        "assumption_ids": [
+          "ASSUMPTION-ANV-01",
+          "ASSUMPTION-ANV-02",
+          "ASSUMPTION-ANV-03",
+          "ASSUMPTION-ANV-04",
+          "ASSUMPTION-ANV-05",
+          "ASSUMPTION-ANV-06"
+        ]
+      }
+    },
+    {
+      "provider_id": "ANV_SIM_P03",
+      "pilot": "anv",
+      "archetype": "balanced",
+      "capabilities": {
+        "production_modes": [
+          "on_site",
+          "off_site",
+          "hybrid"
+        ],
+        "impact_resistance_support": true,
+        "max_dimensions": {
+          "length": 3.0,
+          "height": 3.0,
+          "width": 2.0,
+          "unit": "meter"
+        },
+        "material_families": [
+          "concrete",
+          "metal",
+          "polymer",
+          "composite"
+        ],
+        "material_types": {
+          "concrete": [
+            "reinforced_concrete",
+            "standard"
+          ],
+          "metal": [
+            "standard"
+          ],
+          "polymer": [
+            "standard"
+          ],
+          "composite": [
+            "standard"
+          ]
+        },
+        "location": "Paris",
+        "production_rate_m3_per_day": 0.8,
+        "cost_rate_eur_per_m3": 12000.0,
+        "green_score": 0.7
+      },
+      "current_state": {
+        "stability_score": 0.88,
+        "lead_time_days": 5,
+        "cost_surcharge_pct": 0.0
+      },
+      "provenance": {
+        "origin": "controlled_simulation",
+        "assumption_ids": [
+          "ASSUMPTION-ANV-01",
+          "ASSUMPTION-ANV-02",
+          "ASSUMPTION-ANV-03",
+          "ASSUMPTION-ANV-04",
+          "ASSUMPTION-ANV-05",
+          "ASSUMPTION-ANV-06"
+        ]
+      }
+    },
+    {
+      "provider_id": "ANV_SIM_P04",
+      "pilot": "anv",
+      "archetype": "resilient",
+      "capabilities": {
+        "production_modes": [
+          "on_site",
+          "off_site",
+          "hybrid"
+        ],
+        "impact_resistance_support": true,
+        "max_dimensions": {
+          "length": 3.0,
+          "height": 3.0,
+          "width": 3.0,
+          "unit": "meter"
+        },
+        "material_families": [
+          "concrete",
+          "metal",
+          "polymer",
+          "composite"
+        ],
+        "material_types": {
+          "concrete": [
+            "reinforced_concrete",
+            "standard",
+            "uhpc"
+          ],
+          "metal": [
+            "standard"
+          ],
+          "polymer": [
+            "standard"
+          ],
+          "composite": [
+            "standard"
+          ]
+        },
+        "location": "Berlin",
+        "production_rate_m3_per_day": 0.9,
+        "cost_rate_eur_per_m3": 16000.0,
+        "green_score": 0.75
+      },
+      "current_state": {
+        "stability_score": 0.96,
+        "lead_time_days": 4,
+        "cost_surcharge_pct": 0.0
+      },
+      "provenance": {
+        "origin": "controlled_simulation",
+        "assumption_ids": [
+          "ASSUMPTION-ANV-01",
+          "ASSUMPTION-ANV-02",
+          "ASSUMPTION-ANV-03",
+          "ASSUMPTION-ANV-04",
+          "ASSUMPTION-ANV-05",
+          "ASSUMPTION-ANV-06"
+        ]
+      }
+    },
+    {
+      "provider_id": "ANV_SIM_P05",
+      "pilot": "anv",
+      "archetype": "specialized_constrained",
+      "capabilities": {
+        "production_modes": [
+          "on_site"
+        ],
+        "impact_resistance_support": true,
+        "max_dimensions": {
+          "length": 1.5,
+          "height": 1.5,
+          "width": 1.5,
+          "unit": "meter"
+        },
+        "material_families": [
+          "metal"
+        ],
+        "material_types": {
+          "metal": [
+            "standard"
+          ]
+        },
+        "location": "Munich",
+        "production_rate_m3_per_day": 0.3,
+        "cost_rate_eur_per_m3": 22000.0,
+        "green_score": 0.5
+      },
+      "current_state": {
+        "stability_score": 0.93,
+        "lead_time_days": 15,
+        "cost_surcharge_pct": 5.0
+      },
+      "provenance": {
+        "origin": "controlled_simulation",
+        "assumption_ids": [
+          "ASSUMPTION-ANV-01",
+          "ASSUMPTION-ANV-02",
+          "ASSUMPTION-ANV-03",
+          "ASSUMPTION-ANV-04",
+          "ASSUMPTION-ANV-05",
+          "ASSUMPTION-ANV-06"
+        ]
+      }
+    }
+  ],
+  "reference_tables": {
+    "anv_material_family_cost_multiplier": {
+      "value": {
+        "concrete": 1.0,
+        "polymer": 0.6,
+        "composite": 1.6,
+        "metal": 2.4
+      },
+      "assumption_id": "ASSUMPTION-ANV-03",
+      "provenance": {
+        "origin": "controlled_simulation"
+      }
+    },
+    "anv_object_type_default_material_family": {
+      "value": {
+        "wall": "concrete",
+        "column": "concrete",
+        "facade_element": "composite",
+        "panel": "composite",
+        "barrier": "concrete",
+        "bench": "polymer",
+        "prototype": "polymer",
+        "housing": "metal"
+      },
+      "assumption_id": "ASSUMPTION-ANV-01",
+      "provenance": {
+        "origin": "controlled_simulation"
+      }
+    }
+  }
+}

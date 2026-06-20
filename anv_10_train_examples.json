@@ -1,0 +1,2332 @@
+[
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "We request hybrid (on-site and off-site) 3D printing of 2 composite panels (length 3.0m × height 3.0m × width 0.2m) at Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-BV-3664",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "composite",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-base_valid-formal_request-006393",
+      "source_requirement_model_id": "ANV-F0000-base_valid",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "base_valid",
+      "text_style": "formal_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "Print composite 2 panels (length 3.0m × height 3.0m × width 0.2m) (hybrid: on-site and off-site), Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-BV-3664",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "composite",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-base_valid-concise_request-006394",
+      "source_requirement_model_id": "ANV-F0000-base_valid",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "base_valid",
+      "text_style": "concise_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "3D PRINTING ORDER — COMPOSITE 2 panels (LENGTH 3.0M × HEIGHT 3.0M × WIDTH 0.2M) — HYBRID (ON-SITE AND OFF-SITE). Site: Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-BV-3664",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "composite",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-base_valid-operational_request-006395",
+      "source_requirement_model_id": "ANV-F0000-base_valid",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "base_valid",
+      "text_style": "operational_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "Hello, we'd like to arrange the hybrid (on-site and off-site) 3D printing of 2 composite panels (length 3.0m × height 3.0m × width 0.2m) at Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-BV-3664",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "composite",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-base_valid-email_like_request-006396",
+      "source_requirement_model_id": "ANV-F0000-base_valid",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "base_valid",
+      "text_style": "email_like_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "We request hybrid (on-site and off-site) 3D printing of 2 metal panels (length 3.0m × height 3.0m × width 0.2m) at Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-MP-7065",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-minimal_pair-formal_request-006397",
+      "source_requirement_model_id": "ANV-F0000-minimal_pair",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "minimal_pair",
+      "text_style": "formal_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "Print metal 2 panels (length 3.0m × height 3.0m × width 0.2m) (hybrid: on-site and off-site), Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-MP-7065",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-minimal_pair-concise_request-006398",
+      "source_requirement_model_id": "ANV-F0000-minimal_pair",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "minimal_pair",
+      "text_style": "concise_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "3D PRINTING ORDER — METAL 2 panels (LENGTH 3.0M × HEIGHT 3.0M × WIDTH 0.2M) — HYBRID (ON-SITE AND OFF-SITE). Site: Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-MP-7065",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-minimal_pair-operational_request-006399",
+      "source_requirement_model_id": "ANV-F0000-minimal_pair",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "minimal_pair",
+      "text_style": "operational_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "Hello, we'd like to arrange the hybrid (on-site and off-site) 3D printing of 2 metal panels (length 3.0m × height 3.0m × width 0.2m) at Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-MP-7065",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-minimal_pair-email_like_request-006400",
+      "source_requirement_model_id": "ANV-F0000-minimal_pair",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "minimal_pair",
+      "text_style": "email_like_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "We request hybrid (on-site and off-site) 3D printing of 2 metal panels (length 3.0m × height 3.0m × width 0.2m) at Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-CF-4432",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-counterfactual-formal_request-006401",
+      "source_requirement_model_id": "ANV-F0000-counterfactual",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "counterfactual",
+      "text_style": "formal_request",
+      "status": "valid"
+    }
+  },
+  {
+    "input": {
+      "pilot": "anv",
+      "user_intent": "Print metal 2 panels (length 3.0m × height 3.0m × width 0.2m) (hybrid: on-site and off-site), Przy Bazantarni 3, 02-793, Warsaw, Poland."
+    },
+    "output": {
+      "requirement_model": {
+        "order_id": "ORD-ANV-F0000-CF-4432",
+        "domain": "additive_manufacturing",
+        "goal": "OrderPlan",
+        "mode": "manual",
+        "trigger": {
+          "condition": "OrderSubmitted"
+        },
+        "order_properties": {
+          "production": {
+            "mode": "hybrid",
+            "impact_resistance": null,
+            "start_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            },
+            "end_date": {
+              "after": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              },
+              "before": {
+                "type": null,
+                "date": null,
+                "duration": {
+                  "value": null,
+                  "unit": null
+                },
+                "reference_event": null
+              }
+            }
+          },
+          "items": [
+            {
+              "item_id": "ITEM-001",
+              "object_type": "panel",
+              "quantity": 2,
+              "wall_thickness": {
+                "value": null,
+                "unit": null
+              },
+              "dimensions": [
+                {
+                  "name": "length",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "height",
+                  "value": 3.0,
+                  "unit": "meter"
+                },
+                {
+                  "name": "width",
+                  "value": 0.2,
+                  "unit": "meter"
+                }
+              ]
+            }
+          ],
+          "delivery_datetime": {
+            "after": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            },
+            "before": {
+              "type": null,
+              "date": null,
+              "duration": {
+                "value": null,
+                "unit": null
+              },
+              "reference_event": null
+            }
+          },
+          "material": {
+            "family": "metal",
+            "type": null
+          },
+          "location": {
+            "street_name": "Przy Bazantarni",
+            "street_number": "3",
+            "zipcode": "02-793",
+            "region": "Warsaw",
+            "country": "Poland"
+          }
+        },
+        "intent": {
+          "constraints": {
+            "printing_duration": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            },
+            "supplier": {
+              "location": null,
+              "stability": {
+                "operator": null,
+                "value": null,
+                "unit": null
+              }
+            },
+            "cost": {
+              "operator": null,
+              "value": null,
+              "min_value": null,
+              "max_value": null,
+              "unit": null
+            }
+          },
+          "preferences": {
+            "quality": null,
+            "cost": null,
+            "delivery": null,
+            "green": null
+          }
+        }
+      },
+      "field_source_map": {
+        "order_id": "SYSTEM_GENERATED",
+        "domain": "SYSTEM_DEFAULT",
+        "goal": "SYSTEM_DEFAULT",
+        "mode": "SYSTEM_DEFAULT",
+        "trigger.condition": "SYSTEM_DEFAULT",
+        "order_properties.production.mode": "USER_EXPLICIT",
+        "order_properties.production.impact_resistance": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.date": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.start_date.after.reference_event": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.start_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.type": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.date": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.value": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.duration.unit": "NOT_APPLICABLE",
+        "order_properties.production.end_date.before.reference_event": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.type": "NOT_APPLICABLE",
+        "order_properties.delivery_datetime.before.date": "NOT_APPLICABLE",
+        "order_properties.material.family": "USER_EXPLICIT",
+        "order_properties.material.type": "KG_SELECTED_LATER",
+        "order_properties.location.street_name": "USER_EXPLICIT",
+        "order_properties.location.street_number": "USER_EXPLICIT",
+        "order_properties.location.zipcode": "USER_EXPLICIT",
+        "order_properties.location.region": "USER_EXPLICIT",
+        "order_properties.location.country": "USER_EXPLICIT",
+        "intent.constraints.printing_duration.operator": "NOT_APPLICABLE",
+        "intent.constraints.printing_duration.value": "KG_MAPPED_LATER",
+        "intent.constraints.printing_duration.unit": "NOT_APPLICABLE",
+        "intent.constraints.supplier.location": "KG_SELECTED_LATER",
+        "intent.constraints.supplier.stability.operator": "KG_MAPPED_LATER",
+        "intent.constraints.supplier.stability.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.operator": "NOT_APPLICABLE",
+        "intent.constraints.cost.value": "KG_MAPPED_LATER",
+        "intent.constraints.cost.unit": "NOT_APPLICABLE",
+        "intent.preferences.quality": "NOT_APPLICABLE",
+        "intent.preferences.cost": "NOT_APPLICABLE",
+        "intent.preferences.delivery": "NOT_APPLICABLE",
+        "intent.preferences.green": "NOT_APPLICABLE",
+        "order_properties.items[0].item_id": "SYSTEM_GENERATED",
+        "order_properties.items[0].object_type": "USER_EXPLICIT",
+        "order_properties.items[0].quantity": "USER_EXPLICIT",
+        "order_properties.items[0].wall_thickness.value": "NOT_APPLICABLE",
+        "order_properties.items[0].wall_thickness.unit": "NOT_APPLICABLE",
+        "order_properties.items[0].dimensions[0].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[0].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[1].unit": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].name": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].value": "USER_EXPLICIT",
+        "order_properties.items[0].dimensions[2].unit": "USER_EXPLICIT"
+      },
+      "kg_dependency": {
+        "requires_material_profile": true,
+        "requires_supplier_selection": true,
+        "requires_printer_configuration": true,
+        "requires_cost_estimation": true,
+        "requires_printing_time_estimation": true,
+        "requires_material_quantity_estimation": true,
+        "requires_location_feasibility_check": true,
+        "requires_delivery_feasibility_check": false,
+        "requires_compliance_check": false,
+        "requires_preference_ranking": false
+      },
+      "missing_information": []
+    },
+    "metadata": {
+      "example_id": "ANV-F0000-counterfactual-concise_request-006402",
+      "source_requirement_model_id": "ANV-F0000-counterfactual",
+      "pilot": "anv",
+      "family_id": "ANV-F0000",
+      "family_role": "counterfactual",
+      "text_style": "concise_request",
+      "status": "valid"
+    }
+  }
+]
